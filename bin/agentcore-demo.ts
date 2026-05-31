@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 import * as cdk from 'aws-cdk-lib/core';
-import { AgentcoreDemoStack } from '../lib/agentcore-demo-stack';
+import { AgentCoreDemoStack } from '../lib/agentcore-demo-stack';
 
 const app = new cdk.App();
-new AgentcoreDemoStack(app, 'AgentcoreDemoStack', {
+new AgentCoreDemoStack(app, 'AgentCoreDemoStack', {
   /* If you don't specify 'env', this stack will be environment-agnostic.
    * Account/Region-dependent features and context lookups will not work,
    * but a single synthesized template can be deployed anywhere. */
